@@ -125,7 +125,7 @@ export async function registrarVoto(dados: {
 
   if (error) {
     if (error.code === '23505') {
-      return { success: false, error: 'Já votaste neste cantor com este número.' }
+      return { success: false, error: 'Este número já votou.' }
     }
     return { success: false, error: error.message }
   }

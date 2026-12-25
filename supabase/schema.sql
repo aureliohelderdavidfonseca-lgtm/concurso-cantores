@@ -23,7 +23,7 @@ CREATE TABLE votos (
   telefone_votante TEXT NOT NULL,
   ip_address TEXT,
   created_at TIMESTAMPTZ DEFAULT NOW(),
-  UNIQUE(telefone_votante, cantor_id)
+  UNIQUE(telefone_votante)
 );
 
 -- Tabela configuracoes
